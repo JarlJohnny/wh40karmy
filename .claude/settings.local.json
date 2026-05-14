@@ -1,0 +1,17 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(npm run:*)",
+      "WebFetch(domain:wahapedia.ru)",
+      "Bash(npx tsc:*)",
+      "Bash(node -e ':*)",
+      "Bash(grep -h \"^  {\" -A1 *.ts)",
+      "Bash(curl -s \"https://wahapedia.ru/wh40k10ed/factions/aeldari/\")",
+      "Bash(grep \"^  {$\" \"C:/Users/jarl/wh40k-army-builder/packages/backend/src/seed/datasheets/aeldari.ts\")",
+      "Bash(grep -v \"^$\")",
+      "Bash(xargs grep:*)",
+      "Bash(xargs ls:*)",
+      "Bash(npm install:*)"
+    ]
+  }
+}
